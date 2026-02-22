@@ -44,7 +44,8 @@ function SetupDivs()
 	var forward_button = document.createElement("button");
 	$(forward_button).html('&uarr;');
 	forward_button.className = 'forward_button';
-	$(forward_button).click(function(){
+	$(forward_button).on('touchstart click', function(e){
+		e.preventDefault();
 		MoveForward();
 	});
 	$('#movement_controls').append(forward_button);
@@ -53,7 +54,8 @@ function SetupDivs()
 	var left_button = document.createElement("button");
 	$(left_button).html('&larr;');
 	left_button.className = 'left_button';
-	$(left_button).click(function(){
+	$(left_button).on('touchstart click', function(e){
+		e.preventDefault();
 		LeftTurn();
 	});
 	$('#movement_controls').append(left_button);
@@ -62,7 +64,8 @@ function SetupDivs()
 	var backward_button = document.createElement("button");
 	$(backward_button).html('&darr;');
 	backward_button.className = 'back_button';
-	$(backward_button).click(function(){
+	$(backward_button).on('touchstart click', function(e){
+		e.preventDefault();
 		MoveBackward();
 	});
 	$('#movement_controls').append(backward_button);
@@ -71,7 +74,8 @@ function SetupDivs()
 	var right_button = document.createElement("button");
 	$(right_button).html('&rarr;');
 	right_button.className = 'right_button';
-	$(right_button).click(function(){
+	$(right_button).on('touchstart click', function(e){
+		e.preventDefault();
 		RightTurn();
 	});
 	$('#movement_controls').append(right_button);

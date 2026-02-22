@@ -565,11 +565,12 @@ div.pickup_dialog{
 .movement_controls{
 	vertical-align: top;
 	margin-left: 50%;
-	position: absolute; 
-	left: -500px; 
+	position: absolute;
+	left: -500px;
 	top: 60px;
 	height: 80px;
 	width: 100px;
+	touch-action: manipulation;
 }
 
 .forward_button{
